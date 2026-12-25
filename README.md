@@ -27,6 +27,13 @@ Both initial controls were within 0.01 points of the forecast. On the larger cor
 
 A telescope's focus curve can be characterized once and recalibrated after a filter change. Three series of three images supply FWHM measurements to relocate the focus minimum. A direct measurement at the calculated position checks the prediction. The French edition expands on this protocol and its connection to estimating the location and height of a learning-rate response peak.
 
+## Editable sources
+
+| Edition | Markdown | LaTeX |
+| --- | --- | --- |
+| Français | [Article](PEAK-v2-FR.md) | [Source](sources/PEAK-v2-FR.tex) |
+| English | [Paper](PEAK-v2.md) | [Source](reproduction/PEAK-v2.tex) |
+
 ## Repository contents
 
 - [Reproduction package](reproduction/) — aggregate measurements, analysis scripts, figures, control logs and English LaTeX.
