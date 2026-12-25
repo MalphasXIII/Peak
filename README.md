@@ -40,3 +40,19 @@ A telescope's focus curve can be characterized once and recalibrated after a fil
 - [French LaTeX and figures](sources/) — source of the revised French edition.
 
 **Author** — G. Biesse
+
+## Cite PEAK
+
+G. Biesse (2026). *PEAK: Risk-Aware Learning Rate Calibration for LoRA*, v2. https://github.com/MalphasXIII/Peak
+
+```bibtex
+@misc{biesse2026peak,
+  author = {Biesse, G.},
+  title = {{PEAK}: Risk-Aware Learning Rate Calibration for {LoRA}},
+  year = {2026},
+  version = {2},
+  url = {https://github.com/MalphasXIII/Peak}
+}
+```
+
+The papers and figures use **CC BY 4.0** with attribution to G. Biesse. The implementations, scripts and reusable technical materials use **MIT**. See [licenses and attribution](LICENSE.md) and [citation metadata](CITATION.cff).
