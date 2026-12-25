@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use PEAK in your research, please cite this paper."
+type: article
+title: "PEAK: Risk-Aware Learning Rate Calibration for LoRA"
+authors:
+  - family-names: Biesse
+    given-names: G.
+version: "2"
+date-released: 2026-12-25
+url: "https://github.com/MalphasXIII/Peak"
