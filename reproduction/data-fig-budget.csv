@@ -1,0 +1,29 @@
+rank,runs,method,mean_loss_pp,loss_95th_percentile_pp,shown_in_figure
+8,4,best observed run,0.00788,0.02882,yes
+8,4,quadratic peak,0.00290,0.00936,no
+8,5,best observed run,0.00787,0.02946,yes
+8,5,quadratic peak,0.00282,0.00812,no
+8,5,cubic peak,0.00337,0.01071,yes
+8,6,best observed run,0.00749,0.02714,yes
+8,6,quadratic peak,0.00281,0.00762,no
+8,6,cubic peak,0.00245,0.00749,yes
+8,8,best observed run,0.00688,0.02543,yes
+8,8,quadratic peak,0.00282,0.00660,no
+8,8,cubic peak,0.00166,0.00533,yes
+8,11,best observed run,0.00621,0.02285,yes
+8,11,quadratic peak,0.00276,0.00574,no
+8,11,cubic peak,0.00102,0.00366,yes
+32,4,best observed run,0.00846,0.02981,yes
+32,4,quadratic peak,0.00547,0.02011,no
+32,5,best observed run,0.00800,0.02968,yes
+32,5,quadratic peak,0.00461,0.01062,no
+32,5,cubic peak,0.00202,0.00744,yes
+32,6,best observed run,0.00730,0.02702,yes
+32,6,quadratic peak,0.00457,0.00991,no
+32,6,cubic peak,0.00136,0.00537,yes
+32,8,best observed run,0.00704,0.02580,yes
+32,8,quadratic peak,0.00463,0.00930,no
+32,8,cubic peak,0.00089,0.00361,yes
+32,11,best observed run,0.00660,0.02433,yes
+32,11,quadratic peak,0.00495,0.00879,no
+32,11,cubic peak,0.00060,0.00232,yes

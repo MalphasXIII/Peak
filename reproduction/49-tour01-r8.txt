@@ -1,0 +1,8 @@
+18:58:56 controle : 124 demandes, 10461 cycles dont 1894 echecs | M0 0.8167, observe 0.8189 | ['T'] rang 8 pas 0.00015 lot 2 relu rang de taille max 3
+18:59:00 cycles appris 498478 en 4772 demandes
+18:59:00 verrou de controle : aucun des 722 textes interdits parmi 2534 appris
+18:59:00 demandes 4772 pas 2386
+19:06:02 e1 T : perte 0.2825 | total +0.790 pt [+0.605 ; +0.981] | reussites +0.147 | echecs +3.699
+19:16:01 e2 T : perte 0.2760 | total +0.837 pt [+0.653 ; +1.025] | reussites +0.093 | echecs +4.203
+19:16:10 T arrondi precision d'origine total +0.740 pt [+0.553 ; +0.925] | reussites +0.073 | echecs +3.755
+19:16:18 T arrondi 8 bits total +0.845 pt [+0.661 ; +1.034] | reussites +0.105 | echecs +4.194

@@ -1,0 +1,107 @@
+
+===== rang 8 | 8 points
+A perte si erreur d'un facteur (trop lent, trop rapide) {1.1: [0.0009, 0.001], 1.25: [0.0047, 0.0056], 1.5: [0.0143, 0.0199], 2: [0.0359, 0.064], 3: [0.0697, 0.1812]}
+B vitesse, regret moyen, regret 95 % (simule) {'retenue': ['0.00015', '0.0014', '0.0053'], 'meilleur essai': ['0.00017', '0.0043', '0.0122'], 'risque moyen minimal': ['0.000142', '0.0011', '0.0043'], 'pire cas minimal': ['0.000141', '0.0011', '0.0042']}
+  zone ou la perte reste sous 0,045 a 95 % : [7.739625811681842e-05, 0.00023323597366523463]
+C surestimation : meilleur essai +0.0130 (regret 0.0043, surestime dans 77 % des cas) ; sommet de courbe +0.0020 (regret 0.0010)
+D export : sommet 0.000129 [0.000105 ; 0.000172] gain 0.777 residu 0.024 | a la vitesse retenue courbe 0.775 mesure 0.755 | perte a l'arrondi 0.102 +- 0.050
+
+===== rang 32 | 11 points
+A perte si erreur d'un facteur (trop lent, trop rapide) {1.1: [0.0005, 0.0005], 1.25: [0.0026, 0.0028], 1.5: [0.0081, 0.0096], 2: [0.022, 0.0298], 3: [0.0495, 0.0805]}
+B vitesse, regret moyen, regret 95 % (simule) {'retenue': ['6.2e-05', '0.0005', '0.0019'], 'meilleur essai': ['5.5e-05', '0.0012', '0.0039'], 'risque moyen minimal': ['6.19e-05', '0.0005', '0.0019'], 'pire cas minimal': ['6.14e-05', '0.0005', '0.0018']}
+  zone ou la perte reste sous 0,045 a 95 % : [2.7992411468779854e-05, 0.00012506881478439768]
+C surestimation : meilleur essai +0.0197 (regret 0.0047, surestime dans 91 % des cas) ; sommet de courbe +0.0008 (regret 0.0005)
+D export : sommet 7.51e-05 [6.41e-05 ; 8.48e-05] gain 0.776 residu 0.014 | a la vitesse retenue courbe 0.774 mesure 0.792 | perte a l'arrondi 0.111 +- 0.042
+
+===== E budget egal (simule) : regret moyen / 95 %
+rang 8 essais 4 {'meilleur essai': '0.0079 / 0.0288', 'parabole': '0.0029 / 0.0094'}
+rang 8 essais 5 {'meilleur essai': '0.0079 / 0.0295', 'parabole': '0.0028 / 0.0081', 'degre 3': '0.0034 / 0.0107'}
+rang 8 essais 6 {'meilleur essai': '0.0075 / 0.0271', 'parabole': '0.0028 / 0.0076', 'degre 3': '0.0025 / 0.0075'}
+rang 8 essais 8 {'meilleur essai': '0.0069 / 0.0254', 'parabole': '0.0028 / 0.0066', 'degre 3': '0.0017 / 0.0053'}
+rang 8 essais 11 {'meilleur essai': '0.0062 / 0.0229', 'parabole': '0.0028 / 0.0057', 'degre 3': '0.0010 / 0.0037'}
+rang 32 essais 4 {'meilleur essai': '0.0085 / 0.0298', 'parabole': '0.0055 / 0.0201'}
+rang 32 essais 5 {'meilleur essai': '0.0080 / 0.0297', 'parabole': '0.0046 / 0.0106', 'degre 3': '0.0020 / 0.0074'}
+rang 32 essais 6 {'meilleur essai': '0.0073 / 0.0270', 'parabole': '0.0046 / 0.0099', 'degre 3': '0.0014 / 0.0054'}
+rang 32 essais 8 {'meilleur essai': '0.0070 / 0.0258', 'parabole': '0.0046 / 0.0093', 'degre 3': '0.0009 / 0.0036'}
+rang 32 essais 11 {'meilleur essai': '0.0066 / 0.0243', 'parabole': '0.0049 / 0.0088', 'degre 3': '0.0006 / 0.0023'}
+===== E bis. robustesse : autre forme vraie, autre bruit (simule), 5 essais
+rang 8 verite degre 3 bruit 0.02 {'meilleur de 5': '0.0074 / 0.0260', 'meilleur de 11': '0.0062 / 0.0227', 'parabole, 5': '0.0028 / 0.0077', 'degre 3, 5': '0.0031 / 0.0096'}
+rang 8 verite degre 3 bruit 0.04 {'meilleur de 5': '0.0139 / 0.0530', 'meilleur de 11': '0.0121 / 0.0449', 'parabole, 5': '0.0061 / 0.0263', 'degre 3, 5': '0.0107 / 0.0480'}
+rang 8 verite parabole bruit 0.02 {'meilleur de 5': '0.0074 / 0.0269', 'meilleur de 11': '0.0064 / 0.0229', 'parabole, 5': '0.0009 / 0.0037', 'degre 3, 5': '0.0029 / 0.0107'}
+rang 8 verite parabole bruit 0.04 {'meilleur de 5': '0.0131 / 0.0466', 'meilleur de 11': '0.0114 / 0.0428', 'parabole, 5': '0.0050 / 0.0291', 'degre 3, 5': '0.0101 / 0.0442'}
+rang 8 verite V bruit 0.02 {'meilleur de 5': '0.0185 / 0.0491', 'meilleur de 11': '0.0139 / 0.0383', 'parabole, 5': '0.0352 / 0.0432', 'degre 3, 5': '0.0191 / 0.0340'}
+rang 8 verite V bruit 0.04 {'meilleur de 5': '0.0271 / 0.0747', 'meilleur de 11': '0.0232 / 0.0656', 'parabole, 5': '0.0369 / 0.0558', 'degre 3, 5': '0.0247 / 0.0752'}
+rang 32 verite degre 3 bruit 0.02 {'meilleur de 5': '0.0076 / 0.0277', 'meilleur de 11': '0.0062 / 0.0233', 'parabole, 5': '0.0048 / 0.0108', 'degre 3, 5': '0.0020 / 0.0078'}
+rang 32 verite degre 3 bruit 0.04 {'meilleur de 5': '0.0150 / 0.0566', 'meilleur de 11': '0.0117 / 0.0428', 'parabole, 5': '0.0104 / 0.0467', 'degre 3, 5': '0.0095 / 0.0462'}
+rang 32 verite parabole bruit 0.02 {'meilleur de 5': '0.0071 / 0.0256', 'meilleur de 11': '0.0061 / 0.0223', 'parabole, 5': '0.0006 / 0.0023', 'degre 3, 5': '0.0026 / 0.0096'}
+rang 32 verite parabole bruit 0.04 {'meilleur de 5': '0.0132 / 0.0484', 'meilleur de 11': '0.0110 / 0.0388', 'parabole, 5': '0.0046 / 0.0201', 'degre 3, 5': '0.0092 / 0.0308'}
+rang 32 verite V bruit 0.02 {'meilleur de 5': '0.0207 / 0.0465', 'meilleur de 11': '0.0149 / 0.0388', 'parabole, 5': '0.0378 / 0.0509', 'degre 3, 5': '0.0188 / 0.0340'}
+rang 32 verite V bruit 0.04 {'meilleur de 5': '0.0309 / 0.0799', 'meilleur de 11': '0.0251 / 0.0692', 'parabole, 5': '0.0433 / 0.0812', 'degre 3, 5': '0.0257 / 0.0717'}
+
+===== F. recalages retrospectifs, forme gelee, trois points locaux (reel)
+rang 8 24857 sommet recale 0.000189, hauteur 0.636, residu 0.020 | modele joint 0.000162 | perte prevue si on garde l'ancienne vitesse 0.0050
+rang 8 50059 sommet recale 0.000148, hauteur 0.728, residu 0.012 | modele joint 0.000159 | perte prevue si on garde l'ancienne vitesse 0.0000
+rang 8 100603 sommet recale 0.000156, hauteur 0.761, residu 0.042 | modele joint 0.000156 | perte prevue si on garde l'ancienne vitesse 0.0002
+rang 8 201413 sommet recale 0.000207, hauteur 0.804, residu 0.027 | modele joint 0.000153 | perte prevue si on garde l'ancienne vitesse 0.0095
+rang 32 24857 sommet recale 4.88e-05, hauteur 0.636, residu 0.031 | modele joint 5.93e-05 | perte prevue si on garde l'ancienne vitesse 0.0032
+rang 32 50059 sommet recale 4e-05, hauteur 0.693, residu 0.020 | modele joint 6.06e-05 | perte prevue si on garde l'ancienne vitesse 0.0113
+rang 32 100603 sommet recale 0.000105, hauteur 0.747, residu 0.013 | modele joint 6.19e-05 | perte prevue si on garde l'ancienne vitesse 0.0134
+rang 32 201413 sommet recale 6.98e-05, hauteur 0.802, residu 0.009 | modele joint 6.32e-05 | perte prevue si on garde l'ancienne vitesse 0.0007
+
+===== G. protocole propose : 1/2, 1, 2 fois l'ancienne vitesse (simule), regret moyen / 95 %
+rang 8 courbure x0.5 derive x1 {'garder': '0.0000 / 0.0000', '3 points, forme gelee': '0.0012 / 0.0047', 'parabole libre': '0.0069 / 0.0320', 'meilleur des 3': '0.0070 / 0.0320'} controle 0.89
+rang 8 courbure x0.5 derive x1.25 {'garder': '0.0024 / 0.0024', '3 points, forme gelee': '0.0012 / 0.0042', 'parabole libre': '0.0074 / 0.0275', 'meilleur des 3': '0.0084 / 0.0275'} controle 0.87
+rang 8 courbure x0.5 derive x1.5 {'garder': '0.0071 / 0.0071', '3 points, forme gelee': '0.0019 / 0.0049', 'parabole libre': '0.0059 / 0.0336', 'meilleur des 3': '0.0075 / 0.0349'} controle 0.88
+rang 8 courbure x0.5 derive x2 {'garder': '0.0180 / 0.0180', '3 points, forme gelee': '0.0048 / 0.0121', 'parabole libre': '0.0042 / 0.0181', 'meilleur des 3': '0.0053 / 0.0180'} controle 0.87
+rang 8 courbure x0.5 derive x0.8 {'garder': '0.0028 / 0.0028', '3 points, forme gelee': '0.0022 / 0.0066', 'parabole libre': '0.0036 / 0.0093', 'meilleur des 3': '0.0059 / 0.0093'} controle 0.89
+rang 8 courbure x0.5 derive x0.667 {'garder': '0.0099 / 0.0099', '3 points, forme gelee': '0.0038 / 0.0089', 'parabole libre': '0.0021 / 0.0042', 'meilleur des 3': '0.0064 / 0.0099'} controle 0.90
+rang 8 courbure x0.5 derive x0.5 {'garder': '0.0320 / 0.0320', '3 points, forme gelee': '0.0074 / 0.0131', 'parabole libre': '0.0027 / 0.0102', 'meilleur des 3': '0.0046 / 0.0320'} controle 0.90
+rang 8 courbure x1 derive x1 {'garder': '0.0000 / 0.0000', '3 points, forme gelee': '0.0011 / 0.0041', 'parabole libre': '0.0047 / 0.0343', 'meilleur des 3': '0.0041 / 0.0359'} controle 0.95
+rang 8 courbure x1 derive x1.25 {'garder': '0.0047 / 0.0047', '3 points, forme gelee': '0.0021 / 0.0080', 'parabole libre': '0.0072 / 0.0273', 'meilleur des 3': '0.0105 / 0.0273'} controle 0.94
+rang 8 courbure x1 derive x1.5 {'garder': '0.0143 / 0.0143', '3 points, forme gelee': '0.0028 / 0.0096', 'parabole libre': '0.0060 / 0.0096', 'meilleur des 3': '0.0117 / 0.0143'} controle 0.92
+rang 8 courbure x1 derive x2 {'garder': '0.0359 / 0.0359', '3 points, forme gelee': '0.0024 / 0.0120', 'parabole libre': '0.0026 / 0.0169', 'meilleur des 3': '0.0038 / 0.0359'} controle 0.94
+rang 8 courbure x1 derive x0.8 {'garder': '0.0056 / 0.0056', '3 points, forme gelee': '0.0007 / 0.0024', 'parabole libre': '0.0030 / 0.0186', 'meilleur des 3': '0.0100 / 0.0186'} controle 0.93
+rang 8 courbure x1 derive x0.667 {'garder': '0.0198 / 0.0198', '3 points, forme gelee': '0.0004 / 0.0017', 'parabole libre': '0.0022 / 0.0076', 'meilleur des 3': '0.0117 / 0.0198'} controle 0.93
+rang 8 courbure x1 derive x0.5 {'garder': '0.0640 / 0.0640', '3 points, forme gelee': '0.0002 / 0.0010', 'parabole libre': '0.0027 / 0.0100', 'meilleur des 3': '0.0006 / 0.0000'} controle 0.93
+rang 8 courbure x2 derive x1 {'garder': '0.0000 / 0.0000', '3 points, forme gelee': '0.0040 / 0.0110', 'parabole libre': '0.0029 / 0.0091', 'meilleur des 3': '0.0002 / 0.0000'} controle 0.81
+rang 8 courbure x2 derive x1.25 {'garder': '0.0094 / 0.0094', '3 points, forme gelee': '0.0043 / 0.0179', 'parabole libre': '0.0037 / 0.0103', 'meilleur des 3': '0.0117 / 0.0547'} controle 0.79
+rang 8 courbure x2 derive x1.5 {'garder': '0.0286 / 0.0286', '3 points, forme gelee': '0.0094 / 0.0192', 'parabole libre': '0.0074 / 0.0192', 'meilleur des 3': '0.0228 / 0.0286'} controle 0.87
+rang 8 courbure x2 derive x2 {'garder': '0.0719 / 0.0719', '3 points, forme gelee': '0.0001 / 0.0001', 'parabole libre': '0.0009 / 0.0068', 'meilleur des 3': '0.0006 / 0.0000'} controle 0.55
+rang 8 courbure x2 derive x0.8 {'garder': '0.0113 / 0.0113', '3 points, forme gelee': '0.0136 / 0.0235', 'parabole libre': '0.0019 / 0.0075', 'meilleur des 3': '0.0160 / 0.0372'} controle 0.88
+rang 8 courbure x2 derive x0.667 {'garder': '0.0397 / 0.0397', '3 points, forme gelee': '0.0151 / 0.0153', 'parabole libre': '0.0012 / 0.0050', 'meilleur des 3': '0.0200 / 0.0397'} controle 0.94
+rang 8 courbure x2 derive x0.5 {'garder': '0.1279 / 0.1279', '3 points, forme gelee': '0.0000 / 0.0000', 'parabole libre': '0.0035 / 0.0105', 'meilleur des 3': '0.0000 / 0.0000'} controle 0.00
+rang 32 courbure x0.5 derive x1 {'garder': '0.0000 / 0.0000', '3 points, forme gelee': '0.0012 / 0.0051', 'parabole libre': '0.0059 / 0.0149', 'meilleur des 3': '0.0061 / 0.0149'} controle 0.91
+rang 32 courbure x0.5 derive x1.25 {'garder': '0.0013 / 0.0013', '3 points, forme gelee': '0.0013 / 0.0050', 'parabole libre': '0.0052 / 0.0181', 'meilleur des 3': '0.0056 / 0.0181'} controle 0.91
+rang 32 courbure x0.5 derive x1.5 {'garder': '0.0040 / 0.0040', '3 points, forme gelee': '0.0018 / 0.0060', 'parabole libre': '0.0045 / 0.0248', 'meilleur des 3': '0.0052 / 0.0248'} controle 0.91
+rang 32 courbure x0.5 derive x2 {'garder': '0.0110 / 0.0110', '3 points, forme gelee': '0.0037 / 0.0107', 'parabole libre': '0.0040 / 0.0147', 'meilleur des 3': '0.0048 / 0.0110'} controle 0.92
+rang 32 courbure x0.5 derive x0.8 {'garder': '0.0014 / 0.0014', '3 points, forme gelee': '0.0017 / 0.0067', 'parabole libre': '0.0049 / 0.0271', 'meilleur des 3': '0.0055 / 0.0271'} controle 0.91
+rang 32 courbure x0.5 derive x0.667 {'garder': '0.0048 / 0.0048', '3 points, forme gelee': '0.0025 / 0.0085', 'parabole libre': '0.0032 / 0.0074', 'meilleur des 3': '0.0045 / 0.0048'} controle 0.92
+rang 32 courbure x0.5 derive x0.5 {'garder': '0.0149 / 0.0149', '3 points, forme gelee': '0.0044 / 0.0118', 'parabole libre': '0.0029 / 0.0104', 'meilleur des 3': '0.0051 / 0.0149'} controle 0.91
+rang 32 courbure x1 derive x1 {'garder': '0.0000 / 0.0000', '3 points, forme gelee': '0.0021 / 0.0084', 'parabole libre': '0.0075 / 0.0298', 'meilleur des 3': '0.0079 / 0.0298'} controle 0.94
+rang 32 courbure x1 derive x1.25 {'garder': '0.0026 / 0.0026', '3 points, forme gelee': '0.0025 / 0.0112', 'parabole libre': '0.0068 / 0.0363', 'meilleur des 3': '0.0083 / 0.0363'} controle 0.94
+rang 32 courbure x1 derive x1.5 {'garder': '0.0081 / 0.0081', '3 points, forme gelee': '0.0023 / 0.0057', 'parabole libre': '0.0042 / 0.0079', 'meilleur des 3': '0.0069 / 0.0081'} controle 0.93
+rang 32 courbure x1 derive x2 {'garder': '0.0220 / 0.0220', '3 points, forme gelee': '0.0019 / 0.0097', 'parabole libre': '0.0031 / 0.0140', 'meilleur des 3': '0.0048 / 0.0220'} controle 0.94
+rang 32 courbure x1 derive x0.8 {'garder': '0.0028 / 0.0028', '3 points, forme gelee': '0.0016 / 0.0058', 'parabole libre': '0.0042 / 0.0107', 'meilleur des 3': '0.0064 / 0.0107'} controle 0.93
+rang 32 courbure x1 derive x0.667 {'garder': '0.0096 / 0.0096', '3 points, forme gelee': '0.0012 / 0.0042', 'parabole libre': '0.0025 / 0.0044', 'meilleur des 3': '0.0065 / 0.0096'} controle 0.93
+rang 32 courbure x1 derive x0.5 {'garder': '0.0298 / 0.0298', '3 points, forme gelee': '0.0006 / 0.0032', 'parabole libre': '0.0025 / 0.0103', 'meilleur des 3': '0.0041 / 0.0298'} controle 0.94
+rang 32 courbure x2 derive x1 {'garder': '0.0000 / 0.0000', '3 points, forme gelee': '0.0038 / 0.0132', 'parabole libre': '0.0038 / 0.0255', 'meilleur des 3': '0.0033 / 0.0440'} controle 0.90
+rang 32 courbure x2 derive x1.25 {'garder': '0.0051 / 0.0051', '3 points, forme gelee': '0.0080 / 0.0262', 'parabole libre': '0.0053 / 0.0262', 'meilleur des 3': '0.0102 / 0.0262'} controle 0.90
+rang 32 courbure x2 derive x1.5 {'garder': '0.0162 / 0.0162', '3 points, forme gelee': '0.0072 / 0.0095', 'parabole libre': '0.0046 / 0.0095', 'meilleur des 3': '0.0122 / 0.0162'} controle 0.93
+rang 32 courbure x2 derive x2 {'garder': '0.0440 / 0.0440', '3 points, forme gelee': '0.0000 / 0.0000', 'parabole libre': '0.0025 / 0.0130', 'meilleur des 3': '0.0026 / 0.0440'} controle 0.69
+rang 32 courbure x2 derive x0.8 {'garder': '0.0056 / 0.0056', '3 points, forme gelee': '0.0081 / 0.0214', 'parabole libre': '0.0033 / 0.0214', 'meilleur des 3': '0.0102 / 0.0214'} controle 0.89
+rang 32 courbure x2 derive x0.667 {'garder': '0.0192 / 0.0192', '3 points, forme gelee': '0.0076 / 0.0084', 'parabole libre': '0.0025 / 0.0084', 'meilleur des 3': '0.0124 / 0.0192'} controle 0.94
+rang 32 courbure x2 derive x0.5 {'garder': '0.0596 / 0.0596', '3 points, forme gelee': '0.0000 / 0.0000', 'parabole libre': '0.0026 / 0.0108', 'meilleur des 3': '0.0010 / 0.0000'} controle 0.35
+
+===== H. loi : combien de doublements avant de recaler ?
+rang 8 pente [0.982 0.876 1.074] {'estimee/0.01': 15.767, 'estimee/0.02': 21.855, 'estimee/0.045': 31.779, 'estimee/perte 1M': 0.0001, 'estimee/perte 10M': 0.0008, 'basse/0.01': 2.207, 'basse/0.02': 3.059, 'basse/0.045': 4.448, 'basse/perte 1M': 0.0034, 'basse/perte 10M': 0.0491, 'haute/0.01': 4.689, 'haute/0.02': 6.888, 'haute/0.045': 11.25, 'haute/perte 1M': 0.0009, 'haute/perte 10M': 0.0098}
+rang 32 pente [1.021 0.934 1.298] {'estimee/0.01': 21.651, 'estimee/0.02': 31.401, 'estimee/0.045': 49.544, 'estimee/perte 1M': 0.0, 'estimee/perte 10M': 0.0005, 'basse/0.01': 6.031, 'basse/0.02': 8.395, 'basse/0.045': 12.281, 'basse/perte 1M': 0.0004, 'basse/perte 10M': 0.0058, 'haute/0.01': 1.74, 'haute/0.02': 2.524, 'haute/0.045': 3.981, 'haute/perte 1M': 0.0058, 'haute/perte 10M': 0.058}
+bruit d'un essai 0.0202, 95 % [0.0115 ; 0.0753] (trois paires)
+rang 8, 40/100/300 | forme gelee, sommet libre : bruit equivalent 0.027, p 0.123 | sommet fixe : bruit equivalent 0.029, p 0.046
+rang 32, 40/75/150 | forme gelee, sommet libre : bruit equivalent 0.021, p 0.394 | sommet fixe : bruit equivalent 0.036, p 0.004
+les deux, locaux | forme gelee, sommet libre : bruit equivalent 0.024, p 0.170 | sommet fixe : bruit equivalent 0.032, p 0.001
+rang 8 avec 600 | forme gelee, sommet libre : bruit equivalent 0.061, p 0.000 | sommet fixe : bruit equivalent 0.092, p 0.000
+points caches interieurs reels : erreur moyenne 0.0684, dans 0,045 : 3/8
+  attendu forme exacte, bruit 0.0202 : erreur moyenne 0.0201, reussites 7.4/8, proba d'en avoir 3 ou moins 0.000
+  attendu forme exacte, bruit 0.04 : erreur moyenne 0.0395, reussites 5.1/8, proba d'en avoir 3 ou moins 0.110
+rang 8 meilleur essai exporte 0.00017 mesure 0.790, courbe 0.771 ; vitesse retenue courbe 0.775, ecart courbe -0.0045
+rang 32 meilleur essai exporte 0.00011 mesure 0.777, courbe 0.766 ; vitesse retenue courbe 0.774, ecart courbe -0.0079
