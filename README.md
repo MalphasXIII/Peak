@@ -10,7 +10,18 @@ How do you choose a learning rate when a full sweep takes hours? PEAK borrows fr
 | --- | --- |
 | [English paper](PEAK-v2.pdf) · [Article en français](PEAK-v2-FR.pdf) | [Instructions](reproduction/README.md) · [Measurements](reproduction/measurements.csv) · [Follow-up runs](reproduction/followup.csv) |
 
-## What we measured
+## PEAK v3 · 26 December 2026
+
+| Edition | PDF | Markdown | LaTeX |
+| --- | --- | --- | --- |
+| Français | [PDF](PEAK-v3-FR.pdf) | [Markdown](PEAK-v3-FR.md) | [LaTeX](sources/PEAK-v3-FR.tex) |
+| English | [PDF](PEAK-v3-EN.pdf) | [Markdown](PEAK-v3-EN.md) | [LaTeX](reproduction/PEAK-v3-EN.tex) |
+
+[Download the v3 source and follow-up data package](PEAK-v3-sources-et-donnees.zip).
+
+At 1,009,917 training cycles, the three-probe procedure predicted the fourth-run gains within 0.045 percentage points at both LoRA ranks. The center-probe baseline also met that tolerance. A separate live comparison on 388 new prompts measured paired throughput gains of +0.92% and +1.14% for the rank-8 and rank-32 adapters trained at the center rates.
+
+## Original calibration and follow-up (v2)
 
 The experiments adapt Plouf's multi-token predictor at LoRA ranks 8 and 32. Gains are **percentage points of first-token acceptance in replay**, relative to the original predictor mixture.
 
@@ -21,7 +32,7 @@ The experiments adapt Plouf's multi-token predictor at LoRA ranks 8 and 32. Gain
 | 498,478 | 8 | 0.000150 | +0.915 | +0.837 |
 | 498,478 | 32 | 0.000062 | +0.890 | +0.855 |
 
-Both initial controls were within 0.01 points of the forecast. On the larger corpus, the rank-8 result missed the 0.045-point tolerance. Reusing the shape of the curve with three probes and a fourth confirmation run remains an experimental proposal.
+Both initial controls were within 0.01 points of the forecast. On the larger corpus, the rank-8 result missed the 0.045-point tolerance. V3 reports the subsequent pilot at one million cycles.
 
 ## From telescope focus to model training
 
@@ -43,14 +54,14 @@ A telescope's focus curve can be characterized once and recalibrated after a fil
 
 ## Cite PEAK
 
-G. Biesse (2026). *PEAK: Risk-Aware Learning Rate Calibration for LoRA*, v2. https://github.com/MalphasXIII/Peak
+G. Biesse (2026). *PEAK: Risk-Aware Learning Rate Calibration for LoRA*, v3. https://github.com/MalphasXIII/Peak
 
 ```bibtex
 @misc{biesse2026peak,
   author = {Biesse, G.},
   title = {{PEAK}: Risk-Aware Learning Rate Calibration for {LoRA}},
   year = {2026},
-  version = {2},
+  version = {3},
   url = {https://github.com/MalphasXIII/Peak}
 }
 ```

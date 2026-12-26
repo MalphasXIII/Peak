@@ -5,6 +5,6 @@ title: "PEAK: Risk-Aware Learning Rate Calibration for LoRA"
 authors:
   - family-names: Biesse
     given-names: G.
-version: "2"
-date-released: 2026-12-25
+version: "3"
+date-released: 2026-12-26
 url: "https://github.com/MalphasXIII/Peak"
